@@ -1,0 +1,130 @@
+/* Reset dan gaya dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+        }
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Merriweather', serif;
+        }
+        .bg-batik {
+            background-image: url('data:image/svg+xml,%3Csvg width%3D"40" height%3D"40" viewBox%3D"0 0 40 40" xmlns%3D"http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg"%3E%3Cg fill%3D"%23ef4444" fill-opacity%3D"0.1" fill-rule%3D"evenodd"%3E%3Cpath d%3D"M0 40L40 0H20L0 20M40 40V20L20 40"/%3E%3C/g%3E%3C/svg%3E');
+        
+}
+
+header {
+    background-color: #d62828;
+    color: white;
+    padding: 15px 20px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Sidebar kiri */
+.sidebar {
+    width: 20%;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 5px 0;
+}
+
+/* Konten produk */
+.main-content {
+    width: 60%;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    background: white;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product-card h4 {
+    margin: 10px 0;
+}
+
+.price {
+    color: red;
+    font-weight: bold;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Sidebar kanan */
+.rightbar {
+    width: 20%;
+}
+
+.rightbar h4 {
+    margin-bottom: 10px;
+}
+
+.rightbar .promo {
+    background: #ffefef;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #d62828;
+}
